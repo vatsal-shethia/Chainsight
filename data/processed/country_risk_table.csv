@@ -1,0 +1,11 @@
+country_code,country_name,geo_risk,env_risk,eco_risk,notes
+CN,china,high,high,medium,trade tensions and manufacturing concentration
+IN,india,medium,high,medium,monsoon and infrastructure variability
+US,united states,low,low,low,stable economy and logistics
+AE,uae,low,low,low,logistics hub
+RU,russia,high,medium,high,sanctions and geopolitical instability
+IR,iran,high,low,high,sanctions risk
+MM,myanmar,high,medium,high,political instability
+KP,north korea,high,low,high,restricted trade
+BD,bangladesh,medium,high,medium,flood risk
+VN,vietnam,medium,medium,low,emerging manufacturing hub

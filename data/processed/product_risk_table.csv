@@ -1,0 +1,9 @@
+product_category,tech_risk,eco_risk,risk_level,notes
+semiconductors,high,high,critical,supply shortage and global dependency
+electronics,high,medium,high,component dependency
+skincare,low,low,low,stable demand
+makeup,low,low,low,consumer driven but stable
+pharmaceuticals,high,high,critical,regulatory and supply constraints
+textiles,low,medium,medium,price volatility
+luxury_cosmetics,medium,low,medium,demand sensitive
+haircare,low,low,low,stable category

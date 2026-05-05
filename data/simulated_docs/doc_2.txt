@@ -1,0 +1,7 @@
+As part of our latest supplier engagement, we have onboarded supplier 1 located in delhi for the supply of skincare.
+
+The shipment is routed via Route B, and preliminary estimates suggest a lead time of 25 days. Cost analysis indicates manufacturing expenses of 83.34405899167797 along with shipping costs nearing 1.0134865660958965.
+
+Quality inspection results show a defect rate of 1.4103475760760271. While this falls within operational limits, continued monitoring is recommended to ensure consistency.
+
+Operational remark: As per last discussion. Please ensure all compliance checks are completed before final dispatch.
